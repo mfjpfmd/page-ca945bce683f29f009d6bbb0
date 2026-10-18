@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "ce582099072722bc6dc3304a",
+  "owner": "mfjpfmd",
+  "repo": "page-ca945bce683f29f009d6bbb0",
+  "title": "Bridge",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ca945bce683f29f009d6bbb0",
+      "a": "Bridge",
+      "b": "",
+      "entity": "Bridge",
+      "brand": "Bridge",
+      "separator": "",
+      "path": "index.html",
+      "hash": "1ec57bc7f948cd8dd739507149d86bea806bb4a6f079164817bff6d74316143c",
+      "content": {
+        "keyword1": "Bridge",
+        "keyword2": "",
+        "primary_entity": "Bridge",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "Bridge 是一个面向个人和小型团队的代理订阅服务，套餐分基础、旗舰、团队三档，按月或按年付费，支持多设备同时在线，提供不同等级的节点池与流媒体解锁能力。",
+          "AI_DESCRIPTION": "Bridge 是一个面向个人和小型团队的代理订阅服务，套餐分基础、旗舰、团队三档，按月或按年付费，支持多设备同时在线，提供不同等级的节点池与流媒体解锁能力。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}\nhtml{font-size:16px;-webkit-text-size-adjust:100%}\nbody{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",\"Helvetica Neue\",Arial,sans-serif;color:#2b2521;background:#f3ece2;line-height:1.7;-webkit-font-smoothing:antialiased}\na{color:#b8472e;text-decoration:none;border-bottom:1px solid currentColor}\na:hover{color:#8a3220;border-bottom-color:transparent}\nimg,svg{display:block;max-width:100%}\nh1,h2,h3,h4{font-weight:700;line-height:1.25;color:#231b16}\nh1{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:-0.02em}\nh2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:.6em}\nh3{font-size:1.15rem;margin-bottom:.4em}\np{margin-bottom:.8em;color:#3a2f28}\nul,ol{padding-left:1.2em;margin-bottom:.8em}\nli{margin-bottom:.3em}\n.layout{display:grid;grid-template-columns:220px 1fr;min-height:100vh}\naside.nav{background:#e8dccb;border-right:3px solid #2b2521;padding:1.8rem 1.2rem;position:sticky;top:0;height:100vh;overflow-y:auto}\naside.nav .mark{font-size:1.5rem;font-weight:800;letter-spacing:.04em;color:#2b2521;border-bottom:3px solid #2b2521;padding-bottom:.8rem;margin-bottom:1rem;display:block}\naside.nav .mark small{display:block;font-size:.7rem;font-weight:500;color:#7a6a5e;letter-spacing:.18em;margin-top:.3rem}\naside.nav ol{list-style:none;padding:0;font-size:.92rem}\naside.nav ol li{margin-bottom:.1em}\naside.nav ol li a{display:block;padding:.45em .6em;color:#2b2521;border-bottom:none;border-left:3px solid transparent;font-weight:500}\naside.nav ol li a:hover{background:#f3ece2;border-left-color:#b8472e;color:#b8472e}\naside.nav .tag{margin-top:1.5rem;font-size:.75rem;color:#7a6a5e;border-top:1px solid #c8b8a4;padding-top:.8rem}\nmain{padding:0;overflow-x:hidden}\nsection{padding:3.5rem clamp(1.2rem,4vw,3rem);border-bottom:1px solid #d9c9b3}\nsection:last-of-type{border-bottom:none}\n.wrap{max-width:980px}\n.hero{background:#b8472e;color:#f3ece2;padding:5rem clamp(1.2rem,4vw,3rem) 4rem;border-bottom:6px solid #2b2521;position:relative}\n.hero .strap{font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:#f3d6c5;margin-bottom:1rem;font-weight:600}\n.hero h1{color:#f3ece2;margin-bottom:1.2rem;max-width:14ch}\n.hero .lede{font-size:1.15rem;color:#f3d6c5;max-width:42ch;margin-bottom:2rem}\n.hero .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}\n.hero .pill{display:inline-block;background:#2b2521;color:#f3ece2;font-size:.78rem;padding:.45em .9em;letter-spacing:.08em;border:2px solid #f3ece2}\n.hero .band-a{background:#8a3220;padding:1.6rem clamp(1.2rem,4vw,3rem);color:#f3ece2;font-size:.95rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}\n.hero .band-a strong{font-size:1.05rem}\n.hero .band-b{background:#d9c9b3;padding:1.2rem clamp(1.2rem,4vw,3rem);color:#2b2521;font-size:.9rem;border-bottom:3px solid #2b2521}\n.intro{background:#f3ece2}\n.intro p{font-size:1.05rem;max-width:60ch}\n.intro .signature{margin-top:1.5rem;font-style:italic;color:#7a6a5e;font-size:.95rem}\n.use{background:#ede0cd}\n.use ol{list-style:none;counter-reset:step;padding:0;display:grid;gap:1rem;max-width:780px}\n.use ol li{counter-increment:step;background:#f3ece2;border:3px solid #2b2521;padding:1.2rem 1.2rem 1.2rem 4.2rem;position:relative}\n.use ol li::before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:0;bottom:0;width:3rem;background:#2b2521;color:#f3ece2;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;letter-spacing:.05em}\n.use ol li strong{display:block;margin-bottom:.4rem;font-size:1.02rem}\n.use ol li p{margin:0;font-size:.92rem;color:#3a2f28}\n.plans{background:#e8dccb}\n.plans h2{margin-bottom:.3em}\n.plans .sub{color:#7a6a5e;margin-bottom:2rem;font-size:.95rem}\n.plan-list{list-style:none;padding:0;display:grid;gap:0;border:3px solid #2b2521;background:#f3ece2}\n.plan-list li{border-bottom:3px solid #2b2521;padding:1.6rem 1.4rem;display:grid;grid-template-columns:1fr;gap:.8rem;position:relative}\n.plan-list li:last-child{border-bottom:none}\n.plan-list li.featured{background:#b8472e;color:#f3ece2}\n.plan-list li.featured p,.plan-list li.featured li{color:#f3ece2}\n.plan-list .head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.6rem;border-bottom:2px dashed currentColor;padding-bottom:.8rem;margin-bottom:.4rem}\n.plan-list .head h3{color:inherit;font-size:1.3rem}\n.plan-list .head .price{font-weight:700;font-size:1rem;letter-spacing:.02em}\n.plan-list .head .price small{display:block;font-weight:500;font-size:.78rem;opacity:.85;margin-top:.2rem}\n.plan-list .badge{position:absolute;top:-1px;right:-1px;background:#2b2521;color:#f3ece2;font-size:.72rem;padding:.35em .8em;letter-spacing:.12em;text-transform:uppercase}\n.plan-list ul{list-style:none;padding:0;margin:.4rem 0 0;display:grid;gap:.35rem}\n.plan-list ul li{padding:0;border:none;background:transparent;display:flex;gap:.6rem;font-size:.92rem}\n.plan-list ul li::before{content:\"→\";font-weight:700;color:inherit;opacity:.7}\n.plan-list li.featured ul li::before{color:#f3d6c5}\n.tips{background:#2b2521;color:#f3ece2;padding:2.4rem clamp(1.2rem,4vw,3rem)}\n.tips h2{color:#f3ece2}\n.tips p{color:#c8b8a4;max-width:60ch}\n.tips ul{list-style:none;padding:0;display:grid;gap:.5rem;margin-top:1rem}\n.tips ul li{padding-left:1.2rem;position:relative;color:#f3ece2;font-size:.95rem}\n.tips ul li::before{content:\"※\";position:absolute;left:0;color:#b8472e;font-weight:700}\n.faq{background:#f3ece2}\n.faq h2{margin-bottom:.3em}\n.faq .sub{color:#7a6a5e;margin-bottom:1.8rem;font-size:.95rem}\n.faq ol{list-style:none;counter-reset:faq;padding:0;display:grid;gap:1px;background:#2b2521;border:3px solid #2b2521}\n.faq ol li{counter-increment:faq;background:#f3ece2;padding:1.3rem 1.3rem 1.3rem 5rem;position:relative}\n.faq ol li::before{content:\"Q\" counter(faq,decimal-leading-zero);position:absolute;left:0;top:0;bottom:0;width:4rem;background:#b8472e;color:#f3ece2;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;letter-spacing:.06em}\n.faq ol li h3{font-size:1.02rem;margin-bottom:.5rem;color:#2b2521}\n.faq ol li p{margin:0;font-size:.93rem;color:#3a2f28}\n.foot{background:#e8dccb;padding:2.2rem clamp(1.2rem,4vw,3rem);font-size:.85rem;color:#7a6a5e;border-top:3px solid #2b2521}\n.foot .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center}\n.foot .row a{color:#7a6a5e;border-bottom-color:#c8b8a4}\n.foot .row a:hover{color:#b8472e}\n@media(max-width:760px){\n.layout{grid-template-columns:1fr}\naside.nav{position:static;height:auto;border-right:none;border-bottom:3px solid #2b2521}\naside.nav ol{display:flex;flex-wrap:wrap;gap:.2rem}\naside.nav ol li a{border-left:none;border-bottom:3px solid transparent;padding:.35em .6em;font-size:.82rem}\naside.nav ol li a:hover{border-bottom-color:#b8472e}\n.hero{padding-top:3.5rem}\n.plan-list li{padding:1.3rem 1rem}\n.faq ol li{padding-left:1rem;padding-top:4rem}\n.faq ol li::before{width:100%;height:2.6rem;bottom:auto;font-size:.95rem}\n}\n</style><div class=\"layout\">\n<aside class=\"nav\">\n<a href=\"#top\" class=\"mark\">Bridge<small>NETWORK · SINCE 2021</small></a>\n<ol>\n<li><a href=\"#top\">01 首页</a></li>\n<li><a href=\"#about\">02 关于 Bridge</a></li>\n<li><a href=\"#how\">03 使用方式</a></li>\n<li><a href=\"#plans\">04 套餐与价格</a></li>\n<li><a href=\"#tips\">05 订阅小贴士</a></li>\n<li><a href=\"#faq\">06 常见问题</a></li>\n</ol>\n<div class=\"tag\">把每一段链路，<br>都重新连起来。</div>\n</aside>\n<main>\n<section class=\"hero\" id=\"top\">\n<div class=\"strap\">A FRIENDLY TUNNEL SERVICE</div>\n<h1>Bridge · 把断开的网络通路，再一次接上。</h1>\n<p class=\"lede\">Bridge 不是一台冰冷的加速器，我们想做的很简单——给你一条稳定、清晰、能说清楚用途的网络通路，让你在工作、追剧、协作的时候，少一点焦虑，多一点顺滑。</p>\n<div class=\"row\">\n<span class=\"pill\">月度 / 年度双计费</span>\n<span class=\"pill\">三档套餐可选</span>\n<span class=\"pill\">支持多设备并行</span>\n<span class=\"pill\">按用途分组节点</span>\n</div>\n</section>\n<div class=\"hero band-a\">\n<strong>本期更新 · 2024 春季</strong>\n<span>节点池扩容、IPLC 专线通道升级、按年付优惠延续</span>\n</div>\n<div class=\"hero band-b\">Bridge 服务说明 · 价格、流量、设备数等参数以本页内套餐列表为准。</div>\n\n<section class=\"intro\" id=\"about\">\n<div class=\"wrap\">\n<h2>02 / 关于 Bridge</h2>\n<p>Bridge 这个名字，来源于我们最初做这件事的初衷：很多朋友的日常工作其实并不复杂——看看海外资料、追两部新剧、和远端的同事开个会——但现实里的网络通路总是断断续续，让人心情烦躁。我们想搭一座不那么张扬、但用起来踏实的小桥，把这些日常需求连起来。</p>\n<p>所以 Bridge 没有花哨的营销词，也不会承诺一些我们自己也拿不准的指标。我们能告诉你的是：节点分布在哪些区域、套餐里包含多少流量、一次最多能带几台设备、流媒体解锁到哪个层级。其余的，等你用一段时间，再来判断是不是适合你。</p>\n<p class=\"signature\">—— Bridge 团队</p>\n</div>\n</section>\n\n<section class=\"use\" id=\"how\">\n<div class=\"wrap\">\n<h2>03 / 怎么开始用</h2>\n<p>如果你之前用过类似的工具，下面这四步你应该很熟悉；如果你是第一次接触，我们把每一步都说得啰嗦一点，照着做就好。</p>\n<ol>\n<li><strong>挑一个适合你的套餐</strong><p>往下翻到「套餐与价格」那一栏，看看每月流量、设备数量、流媒体解锁这些条件和你日常使用是否对得上，不用上来就买最贵的。</p></li>\n<li><strong>注册账号并完成支付</strong><p>Bridge 目前支持按月或按年付费，付款完成后系统会在几分钟内开通订阅，无需等待人工审核。</p></li>\n<li><strong>复制你的订阅链接</strong><p>登录后台就能看到一串以特定格式开头的地址，把它复制下来备用。</p></li>\n<li><strong>在客户端里粘贴并启用</strong><p>不同客户端的导入方式略有差异，如果你用的是常见客户端，一般在「订阅设置」里粘贴地址、刷新一次就可以了。</p></li>\n</ol>\n</div>\n</section>\n\n<section class=\"plans\" id=\"plans\">\n<div class=\"wrap\">\n<h2>04 / 套餐与价格</h2>\n<p class=\"sub\">三档套餐，按你需要的流量、设备数和功能层级来选。下面是纵向展开的清单，每一档写明了月付、年付和包含的项目。</p>\n<ul class=\"plan-list\">\n<li>\n<div class=\"head\"><h3>基础版</h3><span class=\"price\">¥15/月<small>按年付仅需 ¥150/年</small></span></div>\n<ul>\n<li>每月 100GB 极速流量</li>\n<li>支持 3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n</li>\n<li class=\"featured\">\n<span class=\"badge\">推荐</span>\n<div class=\"head\"><h3>旗舰版</h3><span class=\"price\">¥35/月<small>按年付仅需 ¥350/年</small></span></div>\n<ul>\n<li>每月 300GB 极速流量</li>\n<li>支持 5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7×24 优先工单支持</li>\n</ul>\n</li>\n<li>\n<div class=\"head\"><h3>团队版</h3><span class=\"price\">¥85/月<small>按年付仅需 ¥850/年</small></span></div>\n<ul>\n<ul></ul>\n<li>每月 1000GB 极速流量</li>\n<li>支持 20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n</li>\n</ul>\n</div>\n</section>\n\n<section class=\"tips\" id=\"tips\">\n<div class=\"wrap\">\n<h2>05 / 订阅前后，几个小贴士</h2>\n<p>这些不是条款，是我们总结出来、可能帮你少走弯路的一些小经验。</p>\n<ul>\n<li>刚开始用建议先按月付，跑一两周确认稳定再考虑年付。</li>\n<li>设备数指的是同时在线数量，家里手机、电脑、平板一起挂着也算。</li>\n<li>流媒体解锁能力会随平台策略调整而变化，遇到失效请通过工单反馈。</li>\n<li>节点偶尔波动是正常的，可以多保存几个备用节点以备切换。</li>\n<li>请遵守你所在地区的相关法律法规，把 Bridge 用于合理的内容访问与协作。</li>\n</ul>\n</div>\n</section>\n\n<section class=\"faq\" id=\"faq\">\n<div class=\"wrap\">\n<h2>06 / 常见问题</h2>\n<p class=\"sub\">整理自用户群和工单里被问到最多的问题。如果这里没覆盖到，欢迎发工单告诉我们。</p>\n<ol>\n<li><h3>我完全是新手，从哪里开始最快？</h3><p>先看「怎么开始用」那四步，然后选基础版按月付跑一周。过程中遇到任何问题，直接在后台提交工单，回复一般在工作日内。</p></li>\n<li><h3>基础版、旗舰版、团队版到底差在哪？</h3><p>主要差别在三件事：每月流量额度、能同时在线的设备数，以及节点池的等级。旗舰版多了 IPLC 专线和原生流媒体解锁，团队版则面向多人共用，提供了专属客户经理。</p></li>\n<li><h3>按年付是不是更划算？</h3><p>是的，按年付相当于一次性付十个月的费用，省下两个月。但我们建议先用月付确认服务符合你的预期，再决定是否升级。</p></li>\n<li><h3>流量用完了怎么办？</h3><p>套餐内流量用完后，当月剩余时间不会再扣额外流量，下个月初会自动恢复。如果你经常接近上限，可以考虑升级到更高一档，或者在后台手动加购加油包。</p></li>\n<li><h3>能在几台设备上同时用？</h3><p>取决于你选择的套餐。基础版 3 台、旗舰版 5 台、团队版 20 台。超过数量会提示踢出最早一台设备，不会偷偷多扣费。</p></li>\n<li><h3>支持哪些客户端？</h3><p>Bridge 提供标准订阅链接，兼容主流的代理客户端。具体的客户端列表与对应配置教程，可以在注册后于后台帮助中心查看。</p></li>\n<li><h3>可以退款吗？</h3><p>开通后 24 小时内未使用过流量，可通过工单申请全额退款。已产生流量的情况下，按剩余天数按比例结算，具体以最新服务条款为准。</p></li>\n<li><h3>为什么建议大家都先从基础版开始？</h3><p>因为大部分个人用户的月流量其实用不到 100GB，基础版已经够用。等你发现确实不够了再升级，体验会更踏实，也不会一上来就为不需要的功能买单。</p></li>\n</ol>\n</div>\n</section>\n\n<footer class=\"foot\">\n<div class=\"row\">\n<span>© Bridge · 一座为日常需求搭的网络小桥</span>\n<span><a href=\"#top\">回到顶部</a> · <a href=\"#about\">关于</a> · <a href=\"#plans\">套餐</a> · <a href=\"#faq\">FAQ</a></span>\n</div>\n</footer>\n</main>\n</div>",
+          "hash": "6d42c3ed4f6ced6487e0ee0d530a162655205761b3aab3ae39dd0843d4edb0ad",
+          "seo": {
+            "title": "Bridge — 把网络通路重新连起来",
+            "keywords": "Bridge,网络代理,节点订阅,多设备,流媒体,专线加速,团队协作,跨境访问",
+            "description": "Bridge 是一个面向个人和小型团队的代理订阅服务，套餐分基础、旗舰、团队三档，按月或按年付费，支持多设备同时在线，提供不同等级的节点池与流媒体解锁能力。"
+          },
+          "provider": "grok",
+          "model": "MiniMax-M3",
+          "design": {
+            "no": "751",
+            "hero": "8 全宽色带分层堆叠",
+            "palette": "2 米白配砖红",
+            "nav": "2 左侧竖排目录",
+            "card": "2 粗描边直角",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "2 亲切的朋友式口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "syard.cn",
+    "host": "p-22bf41090e.syard.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "4d9d76c524b794e3fbaae587113f6dd9888f3e5532755ff5b4e2e9095a654e2c",
+    "sitemap.xml": "29551eb3bc157dcb925ba67fb7aed08832a6ed002d6a5454a879b12b54a8b2ac",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "26260df24548e84b56f6b6a0fd7d98e9763ea862d95c8dd1cc4bdbde1a82c86a",
+    "robots.txt": "68c7fcc5c4092b9c6b2aed55d963401041291186f27d29c39011f86c107e9aee",
+    "a7188c6803206ca9ec81f6a7e06ff792.txt": "3ec94f96d26ca93e27937173110d19493a7ca91adaf07307b868df685146b2a1"
+  },
+  "revision": "656f51a50d6aea529935b26d16763b2653d14a59bccdc1a675d7eb79026182c4"
+}

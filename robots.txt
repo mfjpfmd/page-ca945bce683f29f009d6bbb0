@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-22bf41090e.syard.cn/sitemap.xml
